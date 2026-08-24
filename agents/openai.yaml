@@ -1,4 +1,4 @@
 interface:
   display_name: "指标说明与展示文案优化"
-  short_description: "审查并改写指标、图表、字段与悬停说明，补齐口径、逻辑和证据边界"
-  default_prompt: "使用 $rewrite-metric-explanations 检查这段指标说明，并给出问题、建议和可直接替换的文案。"
+  short_description: "先说明修改思路，判断是否需要重构，并补齐关键背景"
+  default_prompt: "使用 $rewrite-metric-explanations 检查这段指标说明，先说明修改思路、是否建议重构，以及还需补充哪些背景。"
